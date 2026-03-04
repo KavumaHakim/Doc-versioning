@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+
+# Logs
+*.log
+
+# Env / secrets
+.env
+*.env
+.env
+
+# Local data
+/data/
+/doc_versioning/data/
+/doc_versioning/models/
+/doc_versioning/backend/
+/doc_versioning/.doc_versioning/
+
+# OS
+.DS_Store
+Thumbs.db
